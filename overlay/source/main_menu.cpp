@@ -27,6 +27,7 @@ tsl::elm::Element* MainMenu::createUI()
 
     auto list = new tsl::elm::List();
 
+    list->addItem(new tsl::elm::CategoryHeader("Fan Control", true));
     this->_enabledBtn->setStateChangedListener([this](bool state)
     {
         if (state)
